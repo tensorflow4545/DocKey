@@ -62,7 +62,8 @@
 - Install dependencies 
 
 ```bash
-   sudo apt install -y ca-certificates curl```
+   sudo apt install -y ca-certificates curl
+```
 
 - Create Docker Keyring
 
