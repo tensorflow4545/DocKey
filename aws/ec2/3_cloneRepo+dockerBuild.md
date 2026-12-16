@@ -1,6 +1,6 @@
 # Step-3 Cloning the repo and creating docker build
 
-### In this doc we will see how we can clone a repo into ec2 instance and write docker file.We are taking nextjs application into account for this application, where we will be writing docker file for it,we will also cover commands for image build,container , and testing the container health.
+## In this doc we will see how we can clone a repo into ec2 instance and write docker file.We are taking nextjs application into account for this application, where we will be writing docker file for it,we will also cover commands for image build,container , and testing the container health.
 
 ### Step-1 Create directory for the repo
 
