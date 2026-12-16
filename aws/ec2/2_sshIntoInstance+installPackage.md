@@ -22,26 +22,26 @@
    sudo apt update && sudo apt upgrade -y
 ```
 
-### Step-3-Command to setup timezone of india-not a mandatory step
+### Step-4-Command to setup timezone of india-not a mandatory step
 
 ```bash
    sudo timedatectl set-timezone Asia/Kolkata`
    timedatectl
 ```
 
-### Step-4-Install Git on ubuntu
+### Step-5-Install Git on ubuntu
 
 ```bash
    sudo apt install -y git
 ```
 
-### Step-5-Check version of git installation
+### Step-6-Check version of git installation
 
 ```bash
    git --version
 ```
 
-### Step-6-Configure your git credentials if you are not using fine grain token to login into the github
+### Step-7-Configure your git credentials if you are not using fine grain token to login into the github
 
 ```bash
    git config --global user.name "Your Name"
@@ -51,13 +51,13 @@
    git config --global user.email "your-email@example.com"
 ```
 
-### Step-7-Check Configuration
+### Step-8-Check Configuration
 
 ```bash
    git config --global --list
 ```
 
-### Step-8-Docker Engine Installation
+### Step-9-Docker Engine Installation
 
 - Install dependencies 
 
@@ -151,7 +151,7 @@
    sudo systemctl status docker --no-pager
 ```
 
-### Step-9-Nginx installation-For reverse proxy
+### Step-10-Nginx installation-For reverse proxy
 
 - Install nginx
 
@@ -172,7 +172,7 @@
    sudo systemctl status nginx --no-pager
 ```
 
-### Step-10-certbot installtion to generate ssl certificate
+### Step-11-certbot installtion to generate ssl certificate
 
 - Install certbot
 
