@@ -44,6 +44,30 @@ docker image prune -f
 docker system prune -a --volumes
 ```
 
+- Remove a particular container
+
+```bash
+sudo docker rm CONTAINER_ID
+```
+
+- Force remove a running container
+
+```bash
+sudo docker rm -f CONTAINER_ID
+```
+
+- Remove particular image
+
+```bash
+sudo socker rmi IMAGE_ID
+```
+
+- Force remove an image
+
+```bash
+sudo docker rmi -f IMAGE_ID
+```
+
 ## Filters for cleanup commands
 
 - Select resources created before a specific duration/time
