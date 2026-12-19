@@ -6,4 +6,5 @@ The folder structure starts with name of cloud service, inside it lies all possi
 
 ### Applications Covered
 - Basic ec2 deployment with docker and nginx.
+- CI/CD deployment with github OIDC and SSM.
 
